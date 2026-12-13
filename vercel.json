@@ -1,3 +1,10 @@
+
 {
-  "installCommand": "corepack pnpm install --frozen-lockfile"
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://api.kilo.ai/:path*"
+    }
+  ]
 }
